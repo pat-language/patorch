@@ -1,0 +1,12 @@
+[package]
+name = "patorch_examples"
+description = "patorch's example programs"
+
+[pat]
+commit = "3087bf1"
+
+[build]
+release = "true"
+
+[dependencies]
+patorch = { path = "../src" }

@@ -1,0 +1,11 @@
+[package]
+name = "patorch"
+entry = "src/patorch.pat"
+description = "neural networks in pat, after PyTorch"
+
+# the pat commit patorch is built and checked with
+[pat]
+commit = "3087bf1"
+
+[build]
+release = "true"
