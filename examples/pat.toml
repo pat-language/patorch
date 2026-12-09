@@ -3,7 +3,7 @@ name = "patorch_examples"
 description = "patorch's example programs"
 
 [pat]
-commit = "3afed9c"
+commit = "96f17a4"
 
 [build]
 release = "true"
