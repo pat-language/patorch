@@ -3,7 +3,7 @@ name = "patorch_tests"
 description = "patorch tests against PyTorch"
 
 [pat]
-commit = "7d68796"
+commit = "fba620f"
 
 [build]
 release = "true"

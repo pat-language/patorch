@@ -3,7 +3,7 @@ name = "patorch_bench"
 description = "patorch's benchmarks"
 
 [pat]
-commit = "7d68796"
+commit = "fba620f"
 
 [build]
 release = "true"
